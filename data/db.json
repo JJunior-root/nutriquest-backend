@@ -1,0 +1,48 @@
+{
+  "users": [
+    {
+      "id": "315456a3-8a89-4657-9ee4-80b36e17f6dc",
+      "username": "Junior",
+      "email": "junior@gmail.com",
+      "passwordHash": "$2b$10$OXil8TUDEmxzFhN73sPhPOVGMxCeM3b3ZrWUq4ASxLhszLo9IG5za",
+      "xp": 500,
+      "level": 1,
+      "createdAt": "2026-06-24T16:44:53.090Z",
+      "lastLoginAt": null,
+      "profile": {
+        "weight": null,
+        "height": null,
+        "age": null,
+        "goal": null,
+        "activityLevel": null
+      }
+    }
+  ],
+  "foods": [],
+  "shopItems": [
+    {
+      "id": "aa537628-0ffd-4dcf-9d95-eff925eb8394",
+      "userId": "315456a3-8a89-4657-9ee4-80b36e17f6dc",
+      "name": "pamonha",
+      "qty": "",
+      "done": false,
+      "createdAt": "2026-06-24T16:45:08.842Z"
+    },
+    {
+      "id": "54296575-5a31-4fb8-b598-0d65bec6e59e",
+      "userId": "315456a3-8a89-4657-9ee4-80b36e17f6dc",
+      "name": "arroz",
+      "qty": "",
+      "done": false,
+      "createdAt": "2026-06-24T16:45:13.304Z"
+    },
+    {
+      "id": "1b8b36ef-2280-4346-a737-8749105cf419",
+      "userId": "315456a3-8a89-4657-9ee4-80b36e17f6dc",
+      "name": "frango",
+      "qty": "",
+      "done": false,
+      "createdAt": "2026-06-24T16:45:16.840Z"
+    }
+  ]
+}
